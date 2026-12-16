@@ -1,0 +1,293 @@
+{
+    "courses": [
+        {
+            "course_id": "C101",
+            "course_name": "Python for Beginners",
+            "category": "Programming"
+        },
+        {
+            "course_id": "C102",
+            "course_name": "Data Analytics with Pandas",
+            "category": "Data Science"
+        },
+        {
+            "course_id": "C103",
+            "course_name": "SQL Fundamentals",
+            "category": "Database"
+        },
+        {
+            "course_id": "C104",
+            "course_name": "Introduction to Machine Learning",
+            "category": "Artificial Intelligence"
+        },
+        {
+            "course_id": "C105",
+            "course_name": "Web Development Basics",
+            "category": "Programming"
+        }
+    ],
+    "learners": [
+        {
+            "learner_id": "L101",
+            "name": "Aarav Sharma",
+            "email": "aarav@example.com"
+        },
+        {
+            "learner_id": "L102",
+            "name": "Diya Reddy",
+            "email": "diya@example.com"
+        },
+        {
+            "learner_id": "L103",
+            "name": "Kabir Rao",
+            "email": "kabir@example.com"
+        },
+        {
+            "learner_id": "L104",
+            "name": "Meera Nair",
+            "email": "meera@example.com"
+        },
+        {
+            "learner_id": "L105",
+            "name": "Ishaan Patel",
+            "email": "ishaan@example.com"
+        },
+        {
+            "learner_id": "L106",
+            "name": "Ananya Das",
+            "email": "ananya@example.com"
+        },
+        {
+            "learner_id": "L107",
+            "name": "Vikram Sen",
+            "email": "vikram@example.com"
+        },
+        {
+            "learner_id": "L108",
+            "name": "Sara Khan",
+            "email": "sara@example.com"
+        }
+    ],
+    "enrollments": [
+        {
+            "enrollment_id": "E1001",
+            "learner_id": "L101",
+            "course_id": "C101",
+            "progress": 100,
+            "enrolled_on": "2026-10-01"
+        },
+        {
+            "enrollment_id": "E1002",
+            "learner_id": "L102",
+            "course_id": "C101",
+            "progress": 80,
+            "enrolled_on": "2026-10-03"
+        },
+        {
+            "enrollment_id": "E1003",
+            "learner_id": "L103",
+            "course_id": "C101",
+            "progress": 45,
+            "enrolled_on": "2026-10-05"
+        },
+        {
+            "enrollment_id": "E1004",
+            "learner_id": "L104",
+            "course_id": "C102",
+            "progress": 100,
+            "enrolled_on": "2026-10-06"
+        },
+        {
+            "enrollment_id": "E1005",
+            "learner_id": "L105",
+            "course_id": "C102",
+            "progress": 60,
+            "enrolled_on": "2026-10-08"
+        },
+        {
+            "enrollment_id": "E1006",
+            "learner_id": "L101",
+            "course_id": "C103",
+            "progress": 100,
+            "enrolled_on": "2026-10-10"
+        },
+        {
+            "enrollment_id": "E1007",
+            "learner_id": "L102",
+            "course_id": "C103",
+            "progress": 30,
+            "enrolled_on": "2026-10-12"
+        },
+        {
+            "enrollment_id": "E1008",
+            "learner_id": "L103",
+            "course_id": "C104",
+            "progress": 20,
+            "enrolled_on": "2026-10-15"
+        },
+        {
+            "enrollment_id": "E1009",
+            "learner_id": "L104",
+            "course_id": "C104",
+            "progress": 100,
+            "enrolled_on": "2026-10-18"
+        },
+        {
+            "enrollment_id": "E1010",
+            "learner_id": "L105",
+            "course_id": "C104",
+            "progress": 75,
+            "enrolled_on": "2026-10-20"
+        },
+        {
+            "enrollment_id": "E1011",
+            "learner_id": "L101",
+            "course_id": "C102",
+            "progress": 50,
+            "enrolled_on": "2026-11-02"
+        },
+        {
+            "enrollment_id": "E1012",
+            "learner_id": "L103",
+            "course_id": "C103",
+            "progress": 100,
+            "enrolled_on": "2026-11-05"
+        },
+        {
+            "enrollment_id": "E1013",
+            "learner_id": "L106",
+            "course_id": "C102",
+            "progress": 100,
+            "enrolled_on": "2026-11-08"
+        },
+        {
+            "enrollment_id": "E1014",
+            "learner_id": "L107",
+            "course_id": "C102",
+            "progress": 35,
+            "enrolled_on": "2026-11-10"
+        },
+        {
+            "enrollment_id": "E1015",
+            "learner_id": "L108",
+            "course_id": "C105",
+            "progress": 65,
+            "enrolled_on": "2026-11-12"
+        },
+        {
+            "enrollment_id": "E1016",
+            "learner_id": "L106",
+            "course_id": "C105",
+            "progress": 100,
+            "enrolled_on": "2026-11-15"
+        },
+        {
+            "enrollment_id": "E1017",
+            "learner_id": "L107",
+            "course_id": "C105",
+            "progress": 40,
+            "enrolled_on": "2026-12-01"
+        },
+        {
+            "enrollment_id": "E1018",
+            "learner_id": "L108",
+            "course_id": "C104",
+            "progress": 100,
+            "enrolled_on": "2026-12-03"
+        },
+        {
+            "enrollment_id": "E1019",
+            "learner_id": "L108",
+            "course_id": "C103",
+            "progress": 120,
+            "enrolled_on": "2026-12-04"
+        },
+        {
+            "enrollment_id": "E1020",
+            "learner_id": "L999",
+            "course_id": "C101",
+            "progress": 50,
+            "enrolled_on": "2026-12-05"
+        },
+        {
+            "enrollment_id": "E1021",
+            "learner_id": "L101",
+            "course_id": "C101",
+            "progress": 90,
+            "enrolled_on": "2026-12-06"
+        },
+        {
+            "enrollment_id": "E1022",
+            "learner_id": "L102",
+            "course_id": "C105",
+            "progress": 50,
+            "enrolled_on": "not-a-date"
+        }
+    ],
+    "feedback": [
+        {
+            "feedback_id": "F001",
+            "learner_id": "L101",
+            "course_id": "C101",
+            "rating": 5,
+            "comment": "Clear explanations and examples.",
+            "submitted_on": "2026-10-20"
+        },
+        {
+            "feedback_id": "F002",
+            "learner_id": "L102",
+            "course_id": "C101",
+            "rating": 4,
+            "comment": "Good beginner course.",
+            "submitted_on": "2026-10-21"
+        },
+        {
+            "feedback_id": "F003",
+            "learner_id": "L104",
+            "course_id": "C102",
+            "rating": 5,
+            "comment": "Useful practical exercises.",
+            "submitted_on": "2026-10-22"
+        },
+        {
+            "feedback_id": "F004",
+            "learner_id": "L105",
+            "course_id": "C102",
+            "rating": 4,
+            "comment": "Well structured.",
+            "submitted_on": "2026-10-23"
+        },
+        {
+            "feedback_id": "F005",
+            "learner_id": "L103",
+            "course_id": "C103",
+            "rating": 3,
+            "comment": "Needs more examples.",
+            "submitted_on": "2026-11-03"
+        },
+        {
+            "feedback_id": "F006",
+            "learner_id": "L104",
+            "course_id": "C104",
+            "rating": 5,
+            "comment": "Great introduction to ML.",
+            "submitted_on": "2026-11-04"
+        },
+        {
+            "feedback_id": "F007",
+            "learner_id": "L108",
+            "course_id": "C105",
+            "rating": 4,
+            "comment": "Helpful overview.",
+            "submitted_on": "2026-11-20"
+        },
+        {
+            "feedback_id": "F008",
+            "learner_id": "L101",
+            "course_id": "C103",
+            "rating": 7,
+            "comment": "Intentional invalid rating.",
+            "submitted_on": "2026-11-21"
+        }
+    ]
+}

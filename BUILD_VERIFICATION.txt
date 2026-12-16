@@ -1,0 +1,118 @@
+PROJECT 3 BUILD VERIFICATION
+============================
+
+Default run exit code: 0
+
+========== ONLINE LEARNING PLATFORM ANALYTICS ==========
+Courses                  : 5
+Learners                 : 8
+Valid enrollments        : 18
+Completed enrollments    : 8
+Overall completion rate  : 44.44%
+Valid feedback records   : 7
+Average platform rating  : 4.29/5
+Most popular course      : Data Analytics with Pandas
+
+Course rankings:
+1. Data Analytics with Pandas | Enrollments: 5 | Completion: 40.0% | Avg rating: 4.5/5
+2. Introduction to Machine Learning | Enrollments: 4 | Completion: 50.0% | Avg rating: 5.0/5
+3. Python for Beginners | Enrollments: 3 | Completion: 33.33% | Avg rating: 4.5/5
+4. SQL Fundamentals | Enrollments: 3 | Completion: 66.67% | Avg rating: 3.0/5
+5. Web Development Basics | Enrollments: 3 | Completion: 33.33% | Avg rating: 4.0/5
+
+Output directory: /mnt/data/online_learning_analyzer/output
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+2026-12-14 06:24:30,716 | INFO | Starting Online Learning Platform Data Analyzer.
+2026-12-14 06:24:30,721 | WARNING | Rejected enrollment row 19: progress must be numeric and between 0 and 100.
+2026-12-14 06:24:30,722 | WARNING | Rejected enrollment row 20: unknown learner_id.
+2026-12-14 06:24:30,724 | WARNING | Rejected enrollment row 21: duplicate learner-course enrollment.
+2026-12-14 06:24:30,725 | WARNING | Rejected enrollment row 22: invalid enrolled_on date.
+2026-12-14 06:24:30,727 | WARNING | Rejected feedback row 8: rating must be numeric and between 1 and 5.
+2026-12-14 06:24:30,729 | INFO | Validation complete | courses=5 learners=8 enrollments=18 feedback=7
+2026-12-14 06:24:30,761 | INFO | Analysis complete. Reports saved to /mnt/data/online_learning_analyzer/output
+
+Test run exit code: 0
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_completion_rate (test_analyzer.TestAnalytics.test_completion_rate) ... ok
+test_course_enrollment_and_completion_statistics (test_analyzer.TestAnalytics.test_course_enrollment_and_completion_statistics) ... ok
+test_course_feedback_average (test_analyzer.TestAnalytics.test_course_feedback_average) ... ok
+test_empty_completion_rate_is_zero (test_analyzer.TestAnalytics.test_empty_completion_rate_is_zero) ... ok
+test_empty_dataset_is_supported (test_analyzer.TestAnalytics.test_empty_dataset_is_supported) ... ok
+test_filter_by_category_and_minimum_enrollments (test_analyzer.TestAnalytics.test_filter_by_category_and_minimum_enrollments) ... ok
+test_filter_by_course_name (test_analyzer.TestAnalytics.test_filter_by_course_name) ... ok
+test_monthly_trend (test_analyzer.TestAnalytics.test_monthly_trend) ... ok
+test_exports_are_created (test_analyzer.TestFilesAndExports.test_exports_are_created) ... ok
+test_invalid_json_raises_value_error (test_analyzer.TestFilesAndExports.test_invalid_json_raises_value_error) ... ok
+test_json_file_loads (test_analyzer.TestFilesAndExports.test_json_file_loads) ... ok
+test_missing_collection_raises_value_error (test_analyzer.TestFilesAndExports.test_missing_collection_raises_value_error) ... ok
+test_duplicate_course_and_learner_ids_are_rejected (test_analyzer.TestValidation.test_duplicate_course_and_learner_ids_are_rejected) ... ok
+test_duplicate_enrollment_is_rejected (test_analyzer.TestValidation.test_duplicate_enrollment_is_rejected) ... ok
+test_feedback_rating_must_be_between_one_and_five (test_analyzer.TestValidation.test_feedback_rating_must_be_between_one_and_five) ... ok
+test_invalid_date_is_rejected (test_analyzer.TestValidation.test_invalid_date_is_rejected) ... ok
+test_invalid_email_is_rejected (test_analyzer.TestValidation.test_invalid_email_is_rejected) ... ok
+test_progress_below_zero_and_above_100_are_rejected (test_analyzer.TestValidation.test_progress_below_zero_and_above_100_are_rejected) ... ok
+test_unknown_learner_and_course_are_rejected (test_analyzer.TestValidation.test_unknown_learner_and_course_are_rejected) ... ok
+test_valid_records_are_accepted (test_analyzer.TestValidation.test_valid_records_are_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.189s
+
+OK
+
+Filter run exit code: 0
+
+========== ONLINE LEARNING PLATFORM ANALYTICS ==========
+Courses                  : 5
+Learners                 : 8
+Valid enrollments        : 18
+Completed enrollments    : 8
+Overall completion rate  : 44.44%
+Valid feedback records   : 7
+Average platform rating  : 4.29/5
+Most popular course      : Data Analytics with Pandas
+
+Course rankings:
+3. Python for Beginners | Enrollments: 3 | Completion: 33.33% | Avg rating: 4.5/5
+5. Web Development Basics | Enrollments: 3 | Completion: 33.33% | Avg rating: 4.0/5
+
+Output directory: /mnt/data/online_learning_analyzer/output
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+2026-12-14 06:24:40,069 | INFO | Starting Online Learning Platform Data Analyzer.
+2026-12-14 06:24:40,077 | WARNING | Rejected enrollment row 19: progress must be numeric and between 0 and 100.
+2026-12-14 06:24:40,077 | WARNING | Rejected enrollment row 20: unknown learner_id.
+2026-12-14 06:24:40,077 | WARNING | Rejected enrollment row 21: duplicate learner-course enrollment.
+2026-12-14 06:24:40,078 | WARNING | Rejected enrollment row 22: invalid enrolled_on date.
+2026-12-14 06:24:40,079 | WARNING | Rejected feedback row 8: rating must be numeric and between 1 and 5.
+2026-12-14 06:24:40,079 | INFO | Validation complete | courses=5 learners=8 enrollments=18 feedback=7
+2026-12-14 06:24:40,105 | INFO | Analysis complete. Reports saved to /mnt/data/online_learning_analyzer/output
+
